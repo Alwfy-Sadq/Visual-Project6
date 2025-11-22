@@ -1,0 +1,11 @@
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\bin\Debug\مشروع فيجوال 6.exe.config
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع فيجوال 6.vbprojResolveAssemblyReference.cache
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع_فيجوال_6.Form1.resources
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع_فيجوال_6.Resources.resources
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع فيجوال 6.vbproj.GenerateResource.Cache
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\bin\Debug\مشروع فيجوال 6.exe
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\bin\Debug\مشروع فيجوال 6.pdb
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\bin\Debug\مشروع فيجوال 6.xml
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع فيجوال 6.exe
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع فيجوال 6.xml
+c:\users\hp\onedrive\documents\visual studio 2015\Projects\مشروع فيجوال 6\مشروع فيجوال 6\obj\Debug\مشروع فيجوال 6.pdb
